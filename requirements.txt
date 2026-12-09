@@ -1,4 +1,5 @@
 flask
 cs50
 gunicorn
-psycopg2-binary
+
+psycopg[binary]
